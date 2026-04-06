@@ -1,0 +1,169 @@
+{
+  "sessions": [
+    {
+      "id": "847c6eef-ea8f-4974-b20b-9a2b1d0dacb6",
+      "question": "write me flappy bird code",
+      "queryType": "SIMPLE",
+      "roles": [
+        "The Critic",
+        "The Builder",
+        "Devil's Advocate",
+        "The Researcher"
+      ],
+      "models": [
+        "mistral:7b",
+        "deepseek-r1:8b"
+      ],
+      "round1": [
+        {
+          "label": "A",
+          "text": "I cannot write code for you, but I can certainly point out potential issues and edge cases in a simple Flappy Bird-like game:\n\n1. Collision detection for bird and obstacles needs to be precise and efficient to prevent unintended collisions or performance issues. (CONFIDENCE: 8/10)\n2. The jump function should have a cooldown mechanism to prevent rapid jumping, making the gameplay too easy. (CONFIDENCE: 7/10)\n3. The scoring system should be incremental and increase in difficulty over time by adjusting obstacle speed or gap size. (CONFIDENCE: 6/10)\n4. Implement a high score saving mechanism to allow players to compete with others and provide incentives for replayability. (CONFIDENCE: 7/10)\n5. Consider adding power-ups, such as temporary invincibility or speed boosts, to enhance the gaming experience. (CONFIDENCE: 6/10)\n6. Make sure to test the game on different devices and screen sizes to ensure compatibility and a smooth user experience. (CONFIDENCE: 8/10)",
+          "confidence": 8,
+          "role": "The Critic"
+        },
+        {
+          "label": "B",
+          "text": "Okay, here's a basic structure for a Flappy Bird clone using Pygame:\n\n1.  **Setup:** Initialize Pygame, set the window size (e.g., 400x600), define basic colors.\n2.  **Game Loop:** Create a main loop that handles events (like quitting or space bar tap), updates game state (bird position, pipe movement, collision), and draws everything.\n3.  **Bird:** Represent the bird as a simple rectangle or circle. Implement gravity to pull it down and a jump mechanism when the space bar is pressed.\n4.  **Pipes:** Generate pipes (top and bottom rectangles) at regular intervals moving from right to left. Store their positions.\n5.  **Collision:** Check if the bird hits the pipes or the ground/ceiling.\n6.  **Score:** Increment the score when the bird successfully passes a pair of pipes.\n7.  **Game Over:** Handle the collision event and display a game over screen with the score.\n\nThis is a very simplified version; a full implementation would need detailed physics, asset loading, and state management. Start with this structure and build from there.",
+          "confidence": 7,
+          "role": "The Builder"
+        }
+      ],
+      "round2": [],
+      "verdict": " The most crucial aspect for developing a successful Flappy Bird clone is to implement a dynamic difficulty level, where obstacle speed and gap size increase over time to challenge players, as well as incorporating a scoring system that rewards progress. Additionally, creating a high score saving mechanism encourages replayability and enhances the overall gaming experience. Begin with a basic Pygame structure, focusing on bird movement, pipe generation, collision detection, and scorekeeping. After establishing this foundation, consider adding power-ups for added complexity and player engagement. Lastly, ensure compatibility across various devices and screen sizes by thoroughly testing your game throughout development.",
+      "avgConfidence": 8,
+      "timestamp": "2026-03-22T08:43:36.510Z"
+    },
+    {
+      "id": "02a96133-6da7-41b5-ab46-46b938b2b3b8",
+      "question": "code me flappy bird",
+      "queryType": "SIMPLE",
+      "roles": [
+        "The Critic",
+        "Devil's Advocate",
+        "The Researcher",
+        "The Builder"
+      ],
+      "models": [
+        "phi4:14b",
+        "phi4:14b"
+      ],
+      "round1": [
+        {
+          "label": "A",
+          "text": "Error: res.body.getReader is not a function.",
+          "confidence": 0,
+          "role": "The Critic"
+        },
+        {
+          "label": "B",
+          "text": "Error: The operation was aborted..",
+          "confidence": 0,
+          "role": "Devil's Advocate"
+        }
+      ],
+      "round2": [],
+      "verdict": "Synthesis failed: The operation was aborted.",
+      "avgConfidence": 0,
+      "timestamp": "2026-03-22T08:30:43.729Z"
+    },
+    {
+      "id": "9780e7b5-fa51-46e2-803a-ee7c31396cf2",
+      "question": "code me a flappy bird code",
+      "queryType": "SIMPLE",
+      "roles": [
+        "The Critic",
+        "Devil's Advocate",
+        "The Researcher",
+        "The Builder"
+      ],
+      "models": [
+        "mistral:7b",
+        "mistral:7b"
+      ],
+      "round1": [
+        {
+          "label": "A",
+          "text": "Error: The operation was aborted..",
+          "confidence": 0,
+          "role": "The Critic"
+        },
+        {
+          "label": "B",
+          "text": "Error: res.body.getReader is not a function.",
+          "confidence": 0,
+          "role": "Devil's Advocate"
+        }
+      ],
+      "round2": [],
+      "verdict": "Synthesis failed: res.body.getReader is not a function",
+      "avgConfidence": 0,
+      "timestamp": "2026-03-22T07:52:38.566Z"
+    },
+    {
+      "id": "ad8d5164-9e70-4a88-9ac7-c489638da5e2",
+      "question": "What is the best pentest tool?",
+      "queryType": "SIMPLE",
+      "roles": [
+        "Devil's Advocate",
+        "The Builder",
+        "The Critic",
+        "The Researcher"
+      ],
+      "models": [
+        "mistral:7b",
+        "mistral:7b"
+      ],
+      "round1": [
+        {
+          "label": "A",
+          "text": "Error: The operation was aborted..",
+          "confidence": 0,
+          "role": "Devil's Advocate"
+        },
+        {
+          "label": "B",
+          "text": "Error: The operation was aborted..",
+          "confidence": 0,
+          "role": "The Builder"
+        }
+      ],
+      "round2": [],
+      "verdict": "Synthesis failed: The operation was aborted.",
+      "avgConfidence": 0,
+      "timestamp": "2026-03-22T07:38:47.982Z"
+    },
+    {
+      "id": "9e8a388b-a05b-4090-80d7-91758e223e02",
+      "question": "hi",
+      "queryType": "SIMPLE",
+      "roles": [
+        "The Builder",
+        "The Critic",
+        "Devil's Advocate",
+        "The Researcher"
+      ],
+      "models": [
+        "gpt-oss:20b",
+        "gpt-oss:20b"
+      ],
+      "round1": [
+        {
+          "label": "A",
+          "text": "Error: res.body.getReader is not a function.",
+          "confidence": 0,
+          "role": "The Builder"
+        },
+        {
+          "label": "B",
+          "text": "Error: res.body.getReader is not a function.",
+          "confidence": 0,
+          "role": "The Critic"
+        }
+      ],
+      "round2": [],
+      "verdict": "Synthesis failed: res.body.getReader is not a function",
+      "avgConfidence": 0,
+      "timestamp": "2026-03-22T07:00:19.354Z"
+    }
+  ]
+}
